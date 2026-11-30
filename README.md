@@ -1,7 +1,7 @@
 # Privacy Policy
 
 **Candle Master: Trading Game**
-Last updated: 26 November 2026
+Last updated: 30 November 2026
 
 Candle Master is an educational trading simulator for Android and iOS. You
 do not need an account to use it, and we never ask for your name, email,
@@ -55,9 +55,8 @@ notification service is used.
 
 ## Links to other services
 
-The app links to our Telegram community, to the app store listing and to
-market news from TradingView. Those services have their own privacy
-policies.
+The app links to our Telegram community and to the app's listing on Google
+Play or the App Store. Those services have their own privacy policies.
 
 ## Children
 
